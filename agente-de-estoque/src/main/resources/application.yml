@@ -1,0 +1,16 @@
+server.port: 8060
+
+spring:
+  main.banner-mode: off
+  application.name: agente-de-estoque
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API-KEY}
+      chat:
+        model: ${OPENAI_CHAT_MODEL}
+
+    mcp:
+      server:
+        name: estoque-server
+        version: 1.0.0

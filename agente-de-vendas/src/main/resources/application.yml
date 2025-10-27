@@ -1,0 +1,11 @@
+server.port: 8090
+
+spring:
+  main.banner-mode: off
+  application.name: agente-de-vendas
+
+  ai:
+    mcp:
+      server:
+        name: vendas-server
+        version: 1.0.0

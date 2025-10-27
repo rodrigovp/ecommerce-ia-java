@@ -1,0 +1,22 @@
+server.port: 8040
+
+spring:
+  application.name: orquestrador
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API-KEY}
+      chat:
+        model: ${OPENAI_CHAT_MODEL}
+
+    mcp:
+      client:
+        # sse = Server-Sent Events
+        sse:
+          connections:
+            estoque-server:
+              url: http://localhost:8060
+            clientes-server:
+              url: http://localhost:8070
+            vendas-server:
+              url: http://localhost:8090

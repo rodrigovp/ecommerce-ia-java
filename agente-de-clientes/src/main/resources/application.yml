@@ -1,0 +1,11 @@
+server.port: 8070
+
+spring:
+  main.banner-mode: off
+  application.name: agente-de-clientes
+
+  ai:
+    mcp:
+      server:
+        name: clientes-server
+        version: 1.0.0
